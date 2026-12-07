@@ -1,0 +1,178 @@
+
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perpustakaan uin imam bonjol padang</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+  <header id="beranda">
+    <h1>Perpustakaan uin imam bonjol padang</h1>
+    <p class="tagline">Pusat belajar, membaca, dan mencari referensi</p>
+  </header>
+
+  
+  <nav>
+    <a href="#beranda">Home</a>
+    <a href="#tentang">Profil</a>
+    <a href="#galeri">Galeri</a>
+	<a href="#layanan">Layanan</a>
+	<a href="#opac">Opac</a>
+	<a href="#peminjaman">Peminjaman</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+
+  <main>
+
+    
+    <section id="tentang">
+      <h2>Tentang Kami</h2>
+      <img class="foto utama" src="images/gambar1.jpeg" alt="Gedung Perpustakaan uin imam bonjol padang tampak dari depan">
+      <p>
+        Perpustakaan uin imam bonjol padang berada di gedung perpustakaan pusat kampus 3 sungai bangek, Padang.
+        Perpustakaan ini berdiri sejak tahun 1966 dan terus berkembang untuk
+        mendukung kegiatan belajar, mengajar, dan penelitian di lingkungan kampus.
+      </p>
+      <p>
+        Pengunjung dapat menikmati ruang baca, koleksi buku, dan layanan
+        katalog online. Perpustakaan ini juga memperoleh Akreditasi A dari
+        Perpustakaan Nasional RI pada september tahun 2023.
+      </p>
+    </section>
+	
+	
+	
+	<section id="galeri">
+	  <h2>Galeri foto</h2>
+	  <div class="galeri">
+	    <figure>
+		   <img src="images/gambar2.jpeg"  alt="gedung perpustakaan uin imam bonjol padang">
+           <figcaption> gedung perpustakaan</figcaption>
+        </figure>
+        <figure>
+           <img src="images/gambar3.jpeg" alt="meja layanan sirkulasi perpusakaan">
+           <figcaption>layanan sirkulasi</figcaption>
+        </figure>
+        <figure>
+           <img src="images/gambar4.jpeg" alt="rak koleksi buku perpustakaan">
+           <figcaption>koleksi buku</figcaption>
+        </figure>
+      </div>
+    </section>	  
+
+    
+    <section id="katalog">
+      <h2>OPAC</h2>
+	  <p>
+	    opac (Online Public Access Catalog) adalah katalog online untuk menelusuri
+		koleksi perpustakaan berasrkan judul,pengarang,atau subjek.
+	  </p>
+	  <p class="catatan">
+        Data koleksi di bawah ini adalah contoh untuk keperluan tugas, bukan data
+        asli Perpustakaan UIN Imam Bonjol Padang.
+      </p>
+	  
+	  <div class="statistik">
+        <div><strong id="stat-total">5</strong><span>Total koleksi</span></div>
+        <div><strong id="stat-tersedia">5</strong><span>Tersedia</span></div>
+        <div><strong id="stat-dipinjam">0</strong><span>Dipinjam</span></div>
+      </div>
+      
+	  <form class="pencarian" onsubmit="return false;">
+        <input type="text" placeholder="Cari buku, jurnal, e-book..." aria-label="cari koleksi">
+		<select id="pilih-kategori" aria-label="Pilih kategori">
+          <option value="semua">Semua kategori</option>
+        </select>
+        <button type="submit">Cari</button>
+      </form>
+	  
+	  <div id="daftar-buku"></div>
+	 
+	 <a class="tombol" href="https://perpus.uinib.ac.id" targer="_blank" rel=noopener">kunjungi situs perpustakaan</a>
+    </section>
+
+   
+    <section id="layanan">
+      <h2>Layanan</h2>
+      <ul>
+        <li>layanan administrasi</li>
+        <li>layanan sirkulasi(peminjmaman dan pengembalian</li>
+        <li>layanan referensi</li>
+		<li>layanan koleksi tandon</li>
+		<li>layanan bebas pustaka</li>
+		<li>pengecekan similaraty karya ilmiah</li>
+		<li>layanan katalog online</li>
+      </ul>
+    
+      <h3>jam layanan</h2>
+	  <ul>
+	    <li>senin-jumat:07.00-17.00 WIB</li>
+	    <li>sabtu-minggu dan hari libur nasinal:tutup</li>
+	   </ul>
+    </section>
+	
+
+	<section id="peminjaman">
+	  <h2>peminjaman</h2>
+	  <ol>
+	    <li>telusuri koleksi lewat katalog online,lalu catat nomor klasifiksi dan lokasi bukunya.</li>
+		<li>ambil buku yang di inginkan dari rak.</li>
+		<li>bawa buku ke meja sirkulasi dan tunjukkan kartu anggota.</li>
+		<li>petugas mencatat peminjaman,lalu kembalikan buku sebelum jatuh tempo.</li>
+	  </ol>
+	  <p class="catatan">
+        Ketentuan jumlah dan lama peminjaman mengikuti peraturan resmi perpustakaan.
+        Pada formulir contoh ini: maksimal 3 buku per NIM, masa pinjam 7 hari.
+      </p>
+
+      <h3>Formulir Peminjaman Online (Contoh)</h3>
+      <form id="form-pinjam" class="form-pinjam">
+        <label for="pilih-buku">Pilih buku (yang tersedia)</label>
+        <select id="pilih-buku"></select>
+
+        <label for="input-nama">Nama</label>
+        <input type="text" id="input-nama" autocomplete="off">
+
+        <label for="input-nim">NIM</label>
+        <input type="text" id="input-nim" inputmode="numeric" autocomplete="off">
+
+        <label for="input-tanggal">Tanggal pinjam</label>
+        <input type="date" id="input-tanggal">
+
+        <button type="submit">Pinjam Buku</button>
+      </form>
+	  
+	  <h3>Daftar Peminjaman</h3>
+      <div class="bungkus-tabel">
+        <table class="tabel-pinjaman">
+          <thead>
+            <tr><th>Judul</th><th>Nama</th><th>Tanggal</th><th>Status</th><th>Aksi</th></tr>
+          </thead>
+          <tbody id="isiTabel"></tbody>
+        </table>
+      </div>
+      <p class="catatan">Data peminjaman disimpan di browser perangkat ini.</p>
+      <button type="button" id="hapusSemua" class="tombol-bahaya">Hapus semua data peminjaman</button>
+    </section>
+  </main>
+
+  
+  <footer id="kontak">
+      <h2>kontak</h2>
+	  <p>gedung perpustakaan uin imam bonjl padang,kampus 3 sungai bangek,padang,sumatera barat</p>
+    <p>
+      
+      <a href="https://perpus.uinib.ac.id" target="_blank">Situs Resmi Perpustakaan</a>
+      |
+      <a href="mailto:perpustakaan@uinib.ac.id">perpustakaan@uinib.ac.id</a>
+    </p>
+    <p>safbri maisaroh imtinan | NIM [2311050072] | 2026</p>
+  </footer>
+  
+  <script src="script.js"></script>
+
+</body>
+</html>

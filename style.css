@@ -1,0 +1,280 @@
+/* Skema: Split Complementary (hijau terang,hijau tua, emas lampu baca)
+   Kesan:tenang,hangat, dan terpercaya
+   Alasan aksen: hijau dan emas sehingga  serasi karena saling melengkapi mudah terlihat */
+   
+   
+   html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f7f4;
+  color: #1f2a26;
+  margin: 0;
+}
+
+header {
+  background-color: #164336;
+  color: #ffffff;
+  text-align: center;
+  padding: 24px;
+}
+
+header p {
+  color: #e1efe9;
+}
+
+.tombol-hero {
+  display: inline-block;
+  margin-top: 12px;
+  background-color: #c99a2e;
+  color: #ffffff;
+  padding: 10px 22px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.tombol-hero:hover { background-color: #e1efe9; color: #164336; }
+
+nav {
+  background-color: #1f5c4a;
+  padding: 10px;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px;
+}
+
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 14px;
+}
+
+nav a:hover,
+nav a:hover {
+  background-color: #e1efeg;
+  color: #164336;
+}
+
+section {
+  background-color: #ffffff;
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  scroll-margin-top:60px;
+}
+
+h2,h3 {
+  color: #164336;
+}
+
+a {
+  color: #164336;
+}
+
+a:hover {
+  color: #c99a2e;
+}
+
+button {
+  background-color: #c99a2e;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+footer {
+  background-color: #164336;
+  color: #ffffff;
+  text-align: center;
+  padding: 16px;
+}
+
+button:disabled { background-color: #999999;cursor: not-allowed; }
+
+.catatan { font-size: 0.85rem; color: #55645d; }
+
+/* Foto dan galeri */
+.foto-utama {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  margin: 0 0 16px;
+  border-radius: 8px;
+}
+
+.galeri {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.galeri figure { margin: 0; text-align: center; }
+
+.galeri img {
+  display: block;
+  width: 240px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.galeri figcaption { margin-top: 6px; font-size: 0.9rem; }
+
+/* Kartu layanan */
+.kartu-layanan {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.kartu-layanan article {
+  border: 1px solid #1f5c4a;
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.kartu-layanan h3 { margin: 6px 0; font-size: 1rem; }
+.kartu-layanan p { margin: 4px 0; font-size: 0.9rem; }
+
+.nomor {
+  color: #c99a2e;
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+
+/* Statistik OPAC */
+.statistik {
+  display: flex;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.stat {
+  flex: 1;
+  background-color: #e1efe9;
+  border-radius: 8px;
+  padding: 12px;
+  text-align: center;
+}
+
+.stat strong { display: block; font-size: 1.6rem; color: #164336; }
+.stat span { font-size: 0.85rem; }
+
+/* Pencarian */
+.pencarian {
+  display: flex;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+.pencarian input,
+.pencarian select {
+  padding: 8px 12px;
+  font-size: 1rem;
+  border: 1px solid #1f5c4a;
+  border-radius: 4px;
+}
+
+.pencarian input { flex: 1; }
+
+/* Daftar koleksi */
+#daftarKoleksi {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.kartu-buku {
+  border: 1px solid #1f5c4a;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.kartu-buku h4 { margin: 0 0 6px; color: #164336; }
+.kartu-buku p { margin: 4px 0; font-size: 0.9rem; }
+
+.tombol {
+  display: inline-block;
+  background-color: #164336;
+  color: #ffffff;
+  padding: 10px 18px;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.tombol:hover { background-color: #c99a2e; color: #ffffff; }
+
+/* Formulir peminjaman */
+.form-pinjam {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.form-pinjam label { display: grid; gap: 4px; font-size: 0.9rem; }
+
+.form-pinjam input,
+.form-pinjam select {
+  padding: 8px 12px;
+  font-size: 1rem;
+  border: 1px solid #1f5c4a;
+  border-radius: 4px;
+}
+
+#pesanForm { margin: 0; font-weight: bold; }
+
+/* Tabel pinjaman */
+.bungkus-tabel { overflow-x: auto; }
+
+.tabel-pinjaman {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.tabel-pinjaman th,
+.tabel-pinjaman td {
+  border: 1px solid #cfd8d3;
+  padding: 8px;
+  text-align: left;
+}
+
+.tabel-pinjaman th { background-color: #e1efe9; color: #164336; }
+
+.terlambat { color: #b3261e; font-weight: bold; }
+
+.tombol-bahaya { background-color: #b3261e; margin-top: 8px; }
+
+/* Footer */
+footer {
+  background-color: #164336;
+  color: #ffffff;
+  text-align: center;
+  padding: 16px;
+}
+
+footer h2 { color: #ffffff; }
+footer a { color: #e1efe9; }
+.hak { font-size: 0.9rem; opacity: 0.8; }
+
+/* Layar HP */
+@media (max-width: 600px) {
+  .galeri img { width: 100%; max-width: 320px; }
+  .pencarian { flex-direction: column; }
+  .statistik { flex-direction: column; }
+}
+
+footer a {
+  color: #e1efe9;
+}
